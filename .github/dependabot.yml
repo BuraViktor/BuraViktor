@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # Update npm dependencies
+  - package-ecosystem: "npm"
+    versioning-strategy: "auto"
+    update-schedule: "weekly"
+
+  # Update Python dependencies
+  - package-ecosystem: "pip"
+    versioning-strategy: "auto"
+    update-schedule: "weekly"
+
+  # Update GitHub Actions
+  - package-ecosystem: "github-actions"
+    versioning-strategy: "auto"
+    update-schedule: "weekly"
